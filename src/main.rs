@@ -66,7 +66,7 @@ mod OP {
     pub const LDI: u16 = 10;
     pub const STI: u16 = 11;
     pub const JMP: u16 = 12;
-    pub const RES: u16 = 13;
+    pub const RET: u16 = 13;
     pub const LEA: u16 = 14;
     pub const TRAP: u16 = 15;
 }
@@ -356,7 +356,7 @@ fn main() {
                     _ => unreachable!(),
                 }
             }
-            OP::RTI | OP::RES => {}
+            OP::RTI | OP::RET => {}
 
             _ => unreachable!(),
         }
